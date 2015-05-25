@@ -1,6 +1,6 @@
 The [vanillaforums.org](http://vanillaforums.org/) site lists the latest stable version of the Vanilla forum software. Because we've added a few minor things on top of vanilla, we can't simply download and install from scratch each time there's an update. Below is the step-by-step process of how to merge the latest upstream branch into our `29th-extensions-*` branch, push it to our source control, and then pull it onto the production server. In the examples below, we use versions `2.1.8p2` and `2.1.10` to represent the "current version" and "desired version", respectively. Obviously you'll want to change those version numbers when you use it.
 
-On development server, from a fresh clone
+In a local/development environment, clone our forked repo and prepare a new version branch
 ```bash
 $ git clone https://github.com/29th/vanilla.git
 $ cd vanilla
@@ -9,6 +9,14 @@ $ git fetch upstream
 $ git fetch upstream --tags
 $ git checkout 29th-extensions-2.1.8p2
 $ git checkout -b 29th-extensions-2.1.10
+```
+Then open the file `update.sh` and change the `git pull` line to reflect the new branch you've just created (ie. `git pull origin 29th-extensions-2.1.10`) and commit the file change
+```bash
+$ git add update.sh
+$ git commit -m "Updated version in update.sh"
+```
+Then merge in the latest version of the forum from the upstream repo and push it to source control
+```bash
 $ git rebase tags/Vanilla_2.1.10
 $ git push --force origin 29th-extensions-2.1.10
 ```
