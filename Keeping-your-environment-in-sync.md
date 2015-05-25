@@ -7,6 +7,6 @@ $ source sync.sh
 This is just a shortcut for going into each repo and running
 ```bash
 $ git fetch upstream
-$ git merge upstream/master   (or upstream/29th-extensions*)
+$ git merge upstream/master   (or upstream/29th-extensions-*)
 ```
 Note that this only updates your local environment. If you have multiple development environments, you should go into each of your 3 repos and `git push` them to source control.
