@@ -12,8 +12,8 @@ $ cd vanilla
 $ git remote add upstream https://github.com/vanilla/vanilla.git
 $ git fetch upstream
 $ git fetch upstream --tags
-$ git checkout 29th-extensions-2.1.8p2 // (version upgrading from)
-$ git checkout -b 29th-extensions-2.1.10 // (version upgrading to)
+$ git checkout 29th-extensions-2.1.8p2             // (version upgrading from)
+$ git checkout -b 29th-extensions-2.1.10           // (version upgrading to)
 ```
 Then open the file `update.sh` and change the `git pull` line to reflect the new branch you've just created (ie. `git pull origin 29th-extensions-2.1.10`) and commit the file change
 ```bash
