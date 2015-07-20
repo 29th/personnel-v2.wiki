@@ -22,8 +22,8 @@ $ git commit -m "Updated version in update.sh"
 ```
 Then merge in the latest version of the forum from the upstream repo and push it to source control
 ```bash
-$ git rebase tags/Vanilla_2.1.10
-$ git push --force origin 29th-extensions-2.1.10
+$ git rebase tags/Vanilla_2.1.10                     // (version upgrading to)
+$ git push --force origin 29th-extensions-2.1.10     // (version upgrading to)
 ```
 
 On production server, first copy the production forum directory to the staging directory
