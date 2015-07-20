@@ -1,6 +1,9 @@
 The [vanillaforums.org](http://vanillaforums.org/) site lists the latest stable version of the Vanilla forum software. Because we've added a few minor things on top of vanilla, we can't simply download and install from scratch each time there's an update. Below is the step-by-step process of how to merge the latest upstream branch into our `29th-extensions-*` branch, push it to our source control, and then pull it onto the production server. In the examples below, we use versions `2.1.8p2` and `2.1.10` to represent the "current version" and "desired version", respectively. Obviously you'll want to change those version numbers when you use it.
 
-**Before anything else, backup the database!**
+*Before anything else, backup the database!* Replace the bracketed text below (including the brackets) with the database credentials.
+```bash
+mysqldump -u[username] -p [database name] > [database name].sql
+```
 
 In a local/development environment, clone our forked repo and prepare a new version branch
 ```bash
