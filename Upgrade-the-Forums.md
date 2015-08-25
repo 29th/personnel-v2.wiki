@@ -52,4 +52,6 @@ $ rm cache/*.ini
 $ rm cache/Smarty/compile/van*
 $ chmod -R 777 cache
 ```
-The forum should now be upgraded at [forums.29th.org](http://forums.29th.org). Verify by looking at the version number in the footer in the [admin dashboard](http://staging-forums.29th.org/dashboard/settings).
+The forum should now be upgraded at [forums.29th.org](http://forums.29th.org). Verify by looking at the version number in the footer in the [admin dashboard](http://forums.29th.org/dashboard/settings).
+
+Last step is to upgrade the database in case any fields were added/modified. Visit [/index.php?p=/utility/update](http://forums.29th.org/index.php?p=/utility/update) to upgrade.
