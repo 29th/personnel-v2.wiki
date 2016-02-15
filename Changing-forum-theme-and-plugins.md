@@ -18,7 +18,13 @@ For instance, at the time of this writing, the [forums repo](https://github.com/
 ```
 When the forums repo is cloned with the `--recursive` argument, git also clones the submodules in the `.gitmodules` file into the paths specified.
 
-To make changes to the plugins/theme, modify it in its repository first (through the normal fork & pull request workflow), then run the "update submodules" command in the forums repo and commit the forums repo.
+To make changes to the plugins/theme, modify it in its repository first (through the normal fork & pull request workflow), then run the following command from inside the forums repo to update the submodules:
 ```
 git submodule foreach git pull origin master
+```
+Finally, commit your update from inside the forums repo and push your changes via the normal fork & pull request workflow.
+
+Because the forums do not have a continuous integration workflow setup with the production server, you will also need to pull the changes down into the production server. From inside the forums directory on the server:
+```
+git pull origin 29th-extensions-2.1.8p2
 ```
