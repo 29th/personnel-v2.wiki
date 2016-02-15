@@ -1,0 +1,1 @@
+The forum uses git submodules to manage plugins and themes. These are distinct git repos that are pulled in when the forums repo is cloned through the `git clone --recursive` command.
