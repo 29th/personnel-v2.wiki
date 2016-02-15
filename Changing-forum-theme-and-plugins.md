@@ -17,3 +17,5 @@ For instance, at the time of this writing, the [forums repo](https://github.com/
 	url = https://github.com/29th/vanilla-markdownmarkup.git
 ```
 When the forums repo is cloned with the `--recursive` argument, git also clones the submodules in the `.gitmodules` file into the paths specified.
+
+To make changes to the plugins/theme, modify it in its repository first (through the normal fork & pull request workflow), then run the "update submodules" command in the forums repo and commit the forums repo.
