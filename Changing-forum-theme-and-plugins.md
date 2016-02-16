@@ -22,7 +22,7 @@ To make changes to the plugins/theme, modify it in its repository first (through
 ```
 git submodule foreach git pull origin master
 ```
-Finally, commit your update from inside the forums repo and push your changes via the normal fork & pull request workflow.
+Finally, commit your update from inside the forums directory and push your changes to the forums repo via the normal fork & pull request workflow.
 
 Because the forums do not have a continuous integration workflow setup with the production server, you will also need to pull the changes down into the production server. From inside the forums directory on the server:
 ```
