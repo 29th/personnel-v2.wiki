@@ -1,6 +1,6 @@
 The forum uses git submodules to manage plugins and themes. These are distinct git repos that are pulled in when the forums repo is cloned through the `git clone --recursive` command.
 
-For instance, at the time of this writing, the [forums repo](https://github.com/29th/vanilla/tree/29th-extensions-2.1.8p2) has 4 submodules listed in [.gitmodules](https://github.com/29th/vanilla/blob/29th-extensions-2.1.8p2/.gitmodules):
+For instance, at the time of this writing, the [forums repo](https://github.com/29th/vanilla/tree/29th-extensions-2.1.11) has 4 submodules listed in [.gitmodules](https://github.com/29th/vanilla/blob/29th-extensions-2.1.11/.gitmodules):
 
 ```
 [submodule "themes/bootstrap"]
