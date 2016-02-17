@@ -55,3 +55,5 @@ $ chmod -R 777 cache
 The forum should now be upgraded at [forums.29th.org](http://forums.29th.org). Verify by looking at the version number in the footer in the [admin dashboard](http://forums.29th.org/dashboard/settings).
 
 Last step is to upgrade the database in case any fields were added/modified. Visit [/index.php?p=/utility/update](http://forums.29th.org/index.php?p=/utility/update) to upgrade.
+
+When you're finished, also change [this line](https://github.com/29th/personnel/blob/master/scripts/install-vanilla.sh#L5) in the personnel install script so that developers installing the personnel system get the latest version.
