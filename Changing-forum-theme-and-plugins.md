@@ -24,7 +24,7 @@ git submodule foreach git pull origin master
 ```
 Finally, commit your update from inside the forums directory and push your changes to the forums repo via the normal fork & pull request workflow.
 
-Because the forums do not have a continuous integration workflow setup with the production server, you will also need to pull the changes down into the production server. From inside the forums directory on the server:
+Because the forums do not have a continuous integration workflow setup with the production server, you will also need to pull the changes down into the production server. First, **backup the forums directory on the production server**, and then from inside the forums directory on the server:
 ```
 git pull origin 29th-extensions-2.x.x
 ```
