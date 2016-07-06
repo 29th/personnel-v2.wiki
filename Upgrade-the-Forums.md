@@ -8,7 +8,7 @@ mysqldump -u[username] -p [database name] > [database name].sql
 In a local/development environment, clone our forked repo and prepare a new version branch
 ```bash
 $ git clone https://github.com/29th/vanilla.git
-$ cd vanilla
+$ cd forums
 $ git remote add upstream https://github.com/vanilla/vanilla.git
 $ git fetch upstream
 $ git fetch upstream --tags
