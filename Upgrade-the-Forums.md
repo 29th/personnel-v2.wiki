@@ -23,7 +23,6 @@ $ git commit -m "Updated version in update.sh"
 ```
 Then merge in the latest version of the forum from the upstream repo and push it to source control
 ```bash
-$ git rebase tags/Vanilla_2.1.10                     // (version upgrading to)
 $ git rebase --onto tags/Vanilla_2.1.10 tags/Vanilla_2.1.8p2 29th-extensions-2.1.10   // (version upgrading to, version upgrading from, branch just created)
 $ git push --force origin 29th-extensions-2.1.10     // (version upgrading to)
 ```
